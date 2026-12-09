@@ -1,32 +1,38 @@
-# My Advent of AI Slop entry
+# Feline Havoc — Cat-Cam Christmas Chaos
 
-A template for [Advent of AI Slop](https://advent-of-slop.quesma.com): one small web page a day, 1 to 24 December
-2026, built with any AI tool and published on your own GitHub Pages. One copy of this template per day.
+Built for Day 9 ("Feline havoc") of [Advent of AI Slop](https://advent-of-slop.quesma.com).
 
-1. **Use this template** (the green button above) to make your own copy. Owner: you. Visibility: public. Name: the
-   one shown behind the day's door, such as `advent-of-slop-01-living-fishtank`.
-2. Switch on publishing, as below.
-3. Tell your coding agent what you want to build, and give it the instructions shown next to the day's idea.
+**Live page:** https://ripsota.github.io/advent-of-slop-09-feline-havoc/
 
-## Publishing
+## What was built
 
-Every push to `main` publishes the page at `https://<you>.github.io/<repository>/`. GitHub needs it switched on
-once per repository:
+A first-person cat-perspective holiday destruction game styled like 90s MTV animation:
 
-- **Settings > Pages > Source: GitHub Actions**
-- or, with the GitHub CLI: `gh api -X POST "repos/{owner}/{repo}/pages" -f build_type=workflow`
+1. **First-Person Front-Paw POV:** You see only the cat's two striped front legs and claws reaching into the room, tracking your cursor and lunging out to swat, bat, and shred decorations (`Click`/`Tap` to swat, `Space`/Right-Click for double-paw shred).
+2. **4 Jumpable Perches:**
+   - **Floor (`0`):** Prowl the crooked living room, rip presents under the tree, or click directly on the Tree, Window, or Furniture to pounce!
+   - **Christmas Tree (`1`):** Perched in swaying pine boughs—smash glass baubles, shred tinsel, short out fairy lights, and topple the smug star topper.
+   - **Decorated Window (`2`):** Perched on the frosty windowsill—zap and sag the dangling neon string lights, shred velvet curtains, bat hanging ornaments, and leave dirty paw smudges on the glass.
+   - **Furniture (`3`):** Perched on the mantel & sideboard—teeter and shove a snow globe, creepy nutcracker, spiked eggnog bowl, gingerbread house, porcelain Santa, candle, and stockings off the edge.
+3. **90s MTV Cartoon Style & Unfiltered Cat Quips:** Bold ink outlines, halftone dots, 9fps line-boil jitter, CRT scanlines, comic action bursts (`SMASH!`, `BZZZT!`, `RIPPED!`, `TIMBER!`), and a `CAT POV // UNFILTERED` speech bubble packed with irreverent cat jokes.
 
-If a "Publish" run failed before that, open it in the **Actions** tab and press **Re-run all jobs**.
+## Sources
 
-## More
+- **Typography:** [Google Fonts](https://fonts.google.com/) (`Bangers` and `Space Grotesk`)
+- **Sound Effects & 90s Punk Riff:** Browser [Web Audio API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API) (synthesized paw swipes, glass shatters, electrical zaps, shreds, meows, and optional punk bass loop; no external audio assets)
+- **Visuals & Copy:** Custom HTML5 Canvas 2D cartoon renderer (`src/renderer.ts`) and original cat commentary (`src/jokes.ts`)
+- **Starter Template:** [QuesmaOrg/advent-of-slop-template](https://github.com/QuesmaOrg/advent-of-slop-template)
 
-Step by step, from no GitHub account at all: [how to start](https://advent-of-slop.quesma.com/start/).
+## How it was made
 
-It is Vite and TypeScript with pnpm, and a workflow that publishes every push to `main`. What you build is yours
-to choose. Details for you and your agent: [AGENTS.md](AGENTS.md).
+- **Model:** Gemini 4 Hydrogen (High)
+- **Agent:** Antigravity
+- **Tokens used:** Not exposed inside the agent session
+
+## Commands
 
 ```sh
 pnpm install
 pnpm dev      # http://localhost:5173/
-pnpm build
+pnpm build    # typecheck and build to dist/
 ```
