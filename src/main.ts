@@ -46,7 +46,7 @@ app.innerHTML = `
       <button type="button" class="mtv-btn action-shred" id="btn-shred"><span class="kbd">SPC</span> SHRED!</button>
       <button type="button" class="mtv-btn action-joke" id="btn-joke"><span class="kbd">J</span> QUIP</button>
       <button type="button" class="mtv-btn" id="btn-sfx">SFX: ON</button>
-      <button type="button" class="mtv-btn" id="btn-riff">90s RIFF: OFF</button>
+      <button type="button" class="mtv-btn active" id="btn-riff">90s ROCK: ON</button>
       <button type="button" class="mtv-btn action-reset" id="btn-reset">RESET</button>
     </nav>
   </div>
@@ -243,7 +243,7 @@ btnSfx.addEventListener('click', () => {
 
 btnRiff.addEventListener('click', () => {
   const on = audio.toggleMusic();
-  btnRiff.textContent = on ? '90s RIFF: ON' : '90s RIFF: OFF';
+  btnRiff.textContent = on ? '90s ROCK: ON' : '90s ROCK: OFF';
   btnRiff.classList.toggle('active', on);
 });
 

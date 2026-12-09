@@ -19,7 +19,7 @@ A first-person cat-perspective holiday destruction game styled like 90s MTV anim
 ## Sources
 
 - **Typography:** [Google Fonts](https://fonts.google.com/) (`Bangers` and `Space Grotesk`)
-- **Sound Effects & 90s Punk Riff:** Browser [Web Audio API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API) (synthesized paw swipes, glass shatters, electrical zaps, shreds, meows, and optional punk bass loop; no external audio assets)
+- **Sound Effects & 90s Alt-Rock Soundtrack:** Browser [Web Audio API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API) (synthesized distorted power-chord guitars, overdriven bass, rock drums, lead guitar hook, paw swipes, glass shatters, electrical zaps, shreds, and meows; no external audio assets)
 - **Visuals & Copy:** Custom HTML5 Canvas 2D cartoon renderer (`src/renderer.ts`) and original cat commentary (`src/jokes.ts`)
 - **Starter Template:** [QuesmaOrg/advent-of-slop-template](https://github.com/QuesmaOrg/advent-of-slop-template)
 
